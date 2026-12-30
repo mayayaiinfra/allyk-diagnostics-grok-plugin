@@ -1,7 +1,7 @@
 {
   "name": "allyk-diagnostics",
-  "version": "1.0.0",
-  "description": "Help founders and entrepreneurs choose the next customer assumption to test through ALLYK Diagnostics.",
+  "version": "1.2.0",
+  "description": "Turn your business idea and reported customer needs into a focused next check. Preview a diagnostic, save it to your ALLYK task, and continue on allyk.app.",
   "author": {
     "name": "MAYAYAI",
     "url": "https://allyk.app"
@@ -11,12 +11,12 @@
   "license": "Proprietary",
   "keywords": [
     "allyk",
-    "allyk diagnostics",
-    "customer validation",
-    "founder decisions",
-    "business diagnostics"
+    "business",
+    "entrepreneur",
+    "diagnostics",
+    "roadmap"
   ],
-  "logo": "assets/allyk-diagnostics-logo.png",
+  "logo": "assets/allyk-logo.png",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json"
 }

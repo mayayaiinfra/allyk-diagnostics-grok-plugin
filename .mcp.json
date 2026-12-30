@@ -2,7 +2,7 @@
   "mcpServers": {
     "allyk-diagnostics": {
       "type": "http",
-      "url": "https://allyk-fastapi.onrender.com/mcp"
+      "url": "https://allyk.app/connect/mcp"
     }
   }
 }
